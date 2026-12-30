@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "holdingFromWeek": 4,
+  "fullWeightMs": 300000,
+  "name": "Conviction Season 1",
+  "start": "2026-12-14T00:00:00Z",
+  "weeks": 6,
+  "budgets": {
+    "trading": 400000,
+    "referral": 100000
+  },
+  "referredBoostBps": 500,
+  "referralDivisor": 4,
+  "finalAfterMs": 86400000,
+  "excluded": [
+    "excluded"
+  ]
+}
